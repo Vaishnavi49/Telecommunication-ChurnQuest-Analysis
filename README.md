@@ -1,5 +1,8 @@
 # 📊 ChurnQuest: Navigating the Waves of Customer Retention
 
+<img width="1600" height="599" alt="image" src="https://github.com/user-attachments/assets/122e6859-157a-4310-8d42-f6ef978d02e7" />
+
+
 📌 Project Overview
 
 ChurnQuest is a telecommunications customer churn analysis project focused on understanding customer behavior, identifying churn patterns, and uncovering insights that can support customer retention strategies.
